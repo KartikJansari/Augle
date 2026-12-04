@@ -1,0 +1,102 @@
+{
+  "model": "CustomMultiTaskPCBNet",
+  "trainable_parameters": 3327561,
+  "device": "cpu",
+  "img_size": 192,
+  "train_samples": 128,
+  "val_samples": 32,
+  "best_epoch": 8,
+  "best_val_loss": 1.0733,
+  "early_stopped": false,
+  "epochs_completed": 8,
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 1.8435,
+      "val_loss": 1.6989,
+      "val_mask_iou": 0.683,
+      "val_box_iou": 0.5901,
+      "val_cls_acc": 0.4375,
+      "lr": 0.001,
+      "is_best": true,
+      "duration_sec": 25.0
+    },
+    {
+      "epoch": 2,
+      "train_loss": 1.2255,
+      "val_loss": 1.2879,
+      "val_mask_iou": 0.8065,
+      "val_box_iou": 0.735,
+      "val_cls_acc": 0.5625,
+      "lr": 0.000962,
+      "is_best": true,
+      "duration_sec": 23.78
+    },
+    {
+      "epoch": 3,
+      "train_loss": 1.0955,
+      "val_loss": 1.2424,
+      "val_mask_iou": 0.8004,
+      "val_box_iou": 0.724,
+      "val_cls_acc": 0.5312,
+      "lr": 0.000855,
+      "is_best": true,
+      "duration_sec": 24.0
+    },
+    {
+      "epoch": 4,
+      "train_loss": 1.0385,
+      "val_loss": 1.1354,
+      "val_mask_iou": 0.7911,
+      "val_box_iou": 0.7542,
+      "val_cls_acc": 0.5312,
+      "lr": 0.000694,
+      "is_best": true,
+      "duration_sec": 22.96
+    },
+    {
+      "epoch": 5,
+      "train_loss": 0.9986,
+      "val_loss": 1.1017,
+      "val_mask_iou": 0.7931,
+      "val_box_iou": 0.7658,
+      "val_cls_acc": 0.5938,
+      "lr": 0.000505,
+      "is_best": true,
+      "duration_sec": 25.25
+    },
+    {
+      "epoch": 6,
+      "train_loss": 0.9201,
+      "val_loss": 1.0887,
+      "val_mask_iou": 0.8077,
+      "val_box_iou": 0.7751,
+      "val_cls_acc": 0.5312,
+      "lr": 0.000316,
+      "is_best": true,
+      "duration_sec": 26.19
+    },
+    {
+      "epoch": 7,
+      "train_loss": 0.9101,
+      "val_loss": 1.0777,
+      "val_mask_iou": 0.8044,
+      "val_box_iou": 0.7804,
+      "val_cls_acc": 0.5625,
+      "lr": 0.000155,
+      "is_best": true,
+      "duration_sec": 25.94
+    },
+    {
+      "epoch": 8,
+      "train_loss": 0.9204,
+      "val_loss": 1.0733,
+      "val_mask_iou": 0.8062,
+      "val_box_iou": 0.7829,
+      "val_cls_acc": 0.5625,
+      "lr": 4.8e-05,
+      "is_best": true,
+      "duration_sec": 25.52
+    }
+  ]
+}
